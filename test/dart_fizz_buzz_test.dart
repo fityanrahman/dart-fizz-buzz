@@ -1,6 +1,5 @@
+import 'package:dart_fizz_buzz/dart_fizz_buzz.dart';
 import 'package:test/test.dart';
-
-import '../bin/dart_fizz_buzz.dart';
 
 void main() {
 group('fizzBuzz', () {

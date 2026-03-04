@@ -1,18 +1,4 @@
-String fizzBuzz(int number) {
-  if (number % 3 == 0 && number % 5 == 0) {
-    // print('Fizz Buzz');
-    return 'Fizz Buzz';
-  } else if (number % 3 == 0) {
-    // print('Fizz');
-    return 'Fizz';
-  } else if (number % 5 == 0) {
-    // print ('Buzz');
-    return 'Buzz';
-  } else {
-    // print(number);
-    return number.toString();
-  }
-}
+import 'package:dart_fizz_buzz/dart_fizz_buzz.dart';
 
 void main() {
   void printFizzBuzz(int total) {
